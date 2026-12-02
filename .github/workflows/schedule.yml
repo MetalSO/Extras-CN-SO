@@ -2,7 +2,7 @@ on:
   workflow_dispatch:
   schedule:
     # run every 12 hours
-    - cron: "20 */12 * * *"
+    - cron: "27 */12 * * *"
 name: Excavator
 permissions:
   contents: write
