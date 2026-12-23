@@ -1,15 +1,15 @@
 {
-    "version": "0.3.42",
+    "version": "0.3.43",
     "description": "AI 自主渗透测试系统",
     "homepage": "https://github.com/RuoJi6/ARTEX",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RuoJi6/ARTEX/releases/download/v0.3.42/artex-0.3.42-windows-amd64.zip",
-            "hash": "d48e4bdd67c68d230ea483e3ecdd9e6f9b3bacc50cab18ac1c3fb0392fe26c70"
+            "url": "https://github.com/RuoJi6/ARTEX/releases/download/v0.3.43/artex-0.3.43-windows-amd64.zip",
+            "hash": "e1f6d7d98dd91e3981dc6a848a11d61a33c18d09a3d9f6d22431beccb3eb3706"
         }
     },
-    "extract_dir": "artex-0.3.42-windows-amd64",
+    "extract_dir": "artex-0.3.43-windows-amd64",
     "bin": "artex.exe",
     "shortcuts": [
         [
